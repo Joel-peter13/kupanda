@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	
+	<!-- Basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Mobile Meta -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+	
+	<meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    
+    <!-- Site Icons -->
+	<link rel="shortcut icon" href="img/logo/short.jpg" type="image/x-png"/>
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,500,700,900" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css?family=Droid+Serif:400,400i,700,700i" rel="stylesheet"> 
+	
+	
+	<title>Kupanda</title>
+	<meta charset="utf-8">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/carousel.css">
+    <link rel="stylesheet" href="css/animate.css">
+	<link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" type="text/css" href="css/owl.theme.green.min.css">
+	<link rel="stylesheet" type="text/css" href="css/kupanda.css">
+	
+</head>
+<body>
+	
+	<!-- LOADER -->
+    <div id="preloader">
+        <img class="preloader" src="img/loader.gif" alt="">
+    </div><!-- end loader -->
+    <!-- END LOADER -->
+<main id="wrapper">
+		<!-- LOGIN -->
+		<div class="modal fade login" id="login" role="dialog">
+			<div class="modal-dialog modal-lg">
+			  <div class="modal-content">
+				<div class="modal-header">
+				  <button type="button" class="close" data-dismiss="modal">&times;</button>
+				</div>
+				<div class="modal-body">
+				  <div class="modal-content">
+					<div class="modal-header" style="padding: 0;">
+						<form class="login">
+							<div class="conteudo">
+								<div><h1>Faça Login na sua conta Kupanda</h1></div>
+								<div><p> O acesso a conta na <span>Kupanda</span> permite você acompanhar as nossas actualizações, ver todos o seu faturamentos de compras feitas e muito mais...</p></div>
+							</div>
+
+							<div class="conta">
+								<div class="nome">
+										<input type="text" placeholder="Nome de Usuário" name="nome" required>
+									
+										<input type="password" placeholder="Palavra-Passe" name="psw" required>
+								</div>
+								
+								<button class="submit" href="Onschool.html">Entrar</button>
+								<input type="checkbox"><span> Lembra-me</span>
+								
+								<div class="indicacoes">
+									<p>• Esqueceu o <a href="#">Nome de Usuário/Palavra-Passe</a></p>
+									<p>• Não tem uma conta ? <a  class="shopicon btn-info" data-toggle="modal" data-target="#cadastro">Cria Uma</a></p>
+								</div>
+							</div>
+						</form>
+					</div>
+					
+				  </div>
+				  
+				</div>
+				<div class="modal-footer">
+				  <button type="button" class="btn btn-default" data-dismiss="modal" style="padding: 5px 16px;">Fechar</button>
+				</div>
+			  </div>
+			</div>
+		</div>
+        
+		<!-- CADASTRAR -->
+		<div class="modal fade cadastro" id="cadastro" role="dialog">
+			<div class="modal-dialog modal-lg">
+			  <div class="modal-content">
+				<div class="modal-header">
+				  <button type="button" class="close" data-dismiss="modal">&times;</button>
+				</div>
+				<div class="modal-body">
+				  <div class="modal-content">
+					<div class="modal-header" style="padding: 0;">
+						<form id="regForm" action="/action_page.php">
+						  <h1>Cadastrar</h1>
+						  <!-- One "tab" for each step in the form: -->
+						  <div class="tab"><span>Nome</span>
+							<p><input placeholder="Nome*" oninput="this.className = ''" name="nome"></p>
+							<p><input placeholder="Sobrenome*" oninput="this.className = ''" name="snome"></p>
+						  </div>
+						  <div class="tab"><span>Informações de Contacto</span>
+							<p><input placeholder="Endereço de e-mail*" oninput="this.className = ''" name="email"></p>
+							<p><input placeholder="Phone*" oninput="this.className = ''" name="phone"></p>
+						  </div>
+						  <div class="tab"><span>Endereço</span>
+							<p><input placeholder="Número da rua e Número da casa" oninput="this.className = ''" name="dd"></p>
+							<p><input placeholder="Apartamento,Suíte,Unidade,etc(opcional)" name="nn"></p>
+							<p><input placeholder="Cidade" oninput="this.className = ''" name="yyyy"></p>
+						  </div>
+						  <div class="tab"><span>Informações de Login</span>
+							<p><input placeholder="Nome do Usuário" oninput="this.className = ''" name="uname"></p>
+							<p><input placeholder="Palavra Passe" oninput="this.className = ''" name="pword" type="password"></p>
+						  </div>
+						  <div style="overflow:auto;">
+							<div style="float:right;">
+							  <button type="button" id="prevBtn" onclick="nextPrev(-1)">Anterior</button>
+							  <button type="button" id="nextBtn" onclick="nextPrev(1)">Próximo</button>
+							</div>
+						  </div>
+						  <!-- Circles which indicates the steps of the form: -->
+						  <div style="text-align:center;margin-top:40px;">
+							<span class="step"></span>
+							<span class="step"></span>
+							<span class="step"></span>
+							<span class="step"></span>
+						  </div>
+						</form>
+		
+					</div>
+					
+				  </div>
+				  
+				</div>
+				<div class="modal-footer">
+				  <button type="button" class="btn btn-default" data-dismiss="modal" style="padding: 5px 16px;">Fechar</button>
+				</div>
+				
+				<script>
+					var currentTab = 0; // Current tab is set to be the first tab (0)
+					showTab(currentTab); // Display the current tab
+
+					function showTab(n) {
+					  // This function will display the specified tab of the form...
+					  var x = document.getElementsByClassName("tab");
+					  x[n].style.display = "block";
+					  //... and fix the Previous/Next buttons:
+					  if (n == 0) {
+						document.getElementById("prevBtn").style.display = "none";
+					  } else {
+						document.getElementById("prevBtn").style.display = "inline";
+					  }
+					  if (n == (x.length - 1)) {
+						document.getElementById("nextBtn").innerHTML = "Cadastrar";
+					  } else {
+						document.getElementById("nextBtn").innerHTML = "Próximo";
+					  }
+					  //... and run a function that will display the correct step indicator:
+					  fixStepIndicator(n)
+					}
+
+					function nextPrev(n) {
+					  // This function will figure out which tab to display
+					  var x = document.getElementsByClassName("tab");
+					  // Exit the function if any field in the current tab is invalid:
+					  if (n == 1 && !validateForm()) return false;
+					  // Hide the current tab:
+					  x[currentTab].style.display = "none";
+					  // Increase or decrease the current tab by 1:
+					  currentTab = currentTab + n;
+					  // if you have reached the end of the form...
+					  if (currentTab >= x.length) {
+						// ... the form gets submitted:
+						document.getElementById("regForm").Cadastrar();
+						return false;
+					  }
+					  // Otherwise, display the correct tab:
+					  showTab(currentTab);
+					}
+
+					function validateForm() {
+					  // This function deals with validation of the form fields
+					  var x, y, i, valid = true;
+					  x = document.getElementsByClassName("tab");
+					  y = x[currentTab].getElementsByTagName("input");
+					  // A loop that checks every input field in the current tab:
+					  for (i = 0; i < y.length; i++) {
+						// If a field is empty...
+						if (y[i].value == "") {
+						  // add an "invalid" class to the field:
+						  y[i].className += " invalid";
+						  // and set the current valid status to false
+						  valid = false;
+						}
+					  }
+					  // If the valid status is true, mark the step as finished and valid:
+					  if (valid) {
+						document.getElementsByClassName("step")[currentTab].className += " finish";
+					  }
+					  return valid; // return the valid status
+					}
+
+					function fixStepIndicator(n) {
+					  // This function removes the "active" class of all steps...
+					  var i, x = document.getElementsByClassName("step");
+					  for (i = 0; i < x.length; i++) {
+						x[i].className = x[i].className.replace(" active", "");
+					  }
+					  //... and adds the "active" class on the current step:
+					  x[n].className += " active";
+					}
+					</script>
+
+			  </div>
+			</div>
+		</div>
+        
+		<!--END # LOGIN -->
+		
+		<!-- PESQUISAR -->
+        <div class="modal fade pesquisar" id="login-modal" tabindex="-1" role="dialog" aria-hidden="true" style="display: none;">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <!-- Begin # DIV Form -->
+                    <div id="div-forms">
+                        <form id="login-form">
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span class="flaticon-add" aria-hidden="true"></span>
+                            </button>
+                            <div class="modal-body">
+                                <input class="form-control" type="text" placeholder="Oque esta procurando?" required>
+                            </div>
+                        </form><!-- End # Login Form -->
+                    </div><!-- End # DIV Form -->
+                </div>
+            </div>
+        </div>
+		
+		<!-- CARRINHA -->
+		<div class="modal fade carrinha" id="myModal" role="dialog">
+			<div class="modal-dialog modal-lg">
+			  <div class="modal-content">
+				<div class="modal-header">
+				  <button type="button" class="close" data-dismiss="modal">&times;</button>
+				  <h4 class="modal-title text-center" style="color: #444;font-family: calibri,sans-serif;font-size: 22px;">Carrinho</h4>
+				  <div class="heading-underline"></div>
+				</div>
+				<div class="modal-body">
+				  <!--<p>Nenhum produto no carrinho:</p>-->
+				  <div class="modal-content">
+					<div class="modal-header" style="border-top: 1px solid #ddd;     border-top: 1px solid #ddd;margin-top: 20px;padding: 0;">
+						
+						<div class="pr_carrinho alert">
+							<div class="imgnocarrinho"><img src="img/pc.jpg" alt=""></div>
+							<div class="infonocarrinho">
+								<a href="#">Smartphone Samsung Galaxy S20 Ultra 5G 128G Dual Chip<br><span style="color: #555;">1 x </span><span> 930.000 Kz</span></a>
+							</div>
+							<div class="excluirdocarrinho">
+								<a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+							</div>	
+						</div>
+						<div class="pr_carrinho alert">
+							<div class="imgnocarrinho"><img src="img/pc.jpg" alt=""></div>
+							<div class="infonocarrinho">
+								<a href="#">Smartphone Samsung Galaxy S20 Ultra 5G 128G Dual Chip<br><span style="color: #555;">1 x </span><span> 930.000 Kz</span></a>
+							</div>
+							<div class="excluirdocarrinho">
+								<a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+							</div>	
+						</div>
+						<div class="pr_carrinho alert">
+							<div class="imgnocarrinho"><img src="img/pc.jpg" alt=""></div>
+							<div class="infonocarrinho">
+								<a href="#">Smartphone Samsung Galaxy S20 Ultra 5G 128G Dual Chip<br><span style="color: #555;">1 x </span><span> 930.000 Kz</span></a>
+							</div>
+							<div class="excluirdocarrinho">
+								<a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+							</div>	
+						</div>
+						<div class="pr_carrinho alert">
+							<div class="imgnocarrinho"><img src="img/pc.jpg" alt=""></div>
+							<div class="infonocarrinho">
+								<a href="#">Smartphone Samsung Galaxy S20 Ultra 5G 128G Dual Chip<br><span style="color: #555;">1 x </span><span> 930.000 Kz</span></a>
+							</div>
+							<div class="excluirdocarrinho">
+								<a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+							</div>	
+						</div>
+						<div class="pr_carrinho alert">
+							<div class="imgnocarrinho"><img src="img/pc.jpg" alt=""></div>
+							<div class="infonocarrinho">
+								<a href="#">Smartphone Samsung Galaxy S20 Ultra 5G 128G Dual Chip<br><span style="color: #555;">1 x </span><span> 930.000 Kz</span></a>
+							</div>
+							<div class="excluirdocarrinho">
+								<a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+							</div>	
+						</div>
+						<div class="subtotal"><article>Subtotal:</article><article>930.000 Kz</article></div>
+						<div class="botaonocarrinho">
+							<button class="">Ver Carrinho</button>
+							<button class="">Finalizar Comprar</button>
+						</div>
+					  
+					</div>
+					
+				  </div>
+				  
+				</div>
+				<div class="modal-footer">
+				  <button type="button" class="btn btn-default" data-dismiss="modal" style="padding: 6px 18px;">Fechar</button>
+				</div>
+			  </div>
+			</div>
+		</div>
+        <!--END # CARRINHA -->
+		
+		<header class="header">
+				<div class="topbar clearfix">
+					<div class="container">
+						<div class="row-fluid">
+							<div class="col-md-6 col-sm-6 text-left">
+								<p>
+									<strong><i class="fa fa-user"></i></strong><a href="mailto:#" class="shopicon btn-info " data-toggle="modal" data-target="#login" style="font-family: calibri, arial, sans-serif; margin-right: 4px;">Entrar </a><span> | </span><a href="#" class="shopicon btn-info" data-toggle="modal" data-target="#cadastro"  style="font-family: calibri, arial, sans-serif; margin-right: 10px;"> Criar uma Conta</a>
+									<strong><i class="fa fa-phone"></i></strong> +244 943 123 456 &nbsp;&nbsp;
+									<strong><i class="fa fa-envelope"></i></strong> <a href="mailto:#">kupanda@gmail.com</a>
+								</p>
+							</div><!-- end left -->
+							<div class="col-md-6 col-sm-6 hidden-xs text-right">
+								<div class="social">
+									<a class="facebook" href="#" data-tooltip="tooltip" data-placement="bottom" title="Facebook"><i class="fa fa-facebook"></i></a>              
+									<a class="twitter" href="#" data-tooltip="tooltip" data-placement="bottom" title="Twitter"><i class="fa fa-twitter"></i></a>
+									<a class="google" href="#" data-tooltip="tooltip" data-placement="bottom" title="Google Plus"><i class="fa fa-google-plus"></i></a>
+									<a class="linkedin" href="#" data-tooltip="tooltip" data-placement="bottom" title="Linkedin"><i class="fa fa-linkedin"></i></a>
+									<a class="pinterest" href="#" data-tooltip="tooltip" data-placement="bottom" title="Pinterest"><i class="fa fa-pinterest"></i></a>
+								</div><!-- end social -->
+							</div><!-- end left -->
+						</div><!-- end row -->
+					</div><!-- end container -->
+				</div><!-- end topbar -->
+				
+				<div class="container">
+					<nav class="navbar navbar-default yamm">
+						<div class="navbar-header">
+							<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+							<div class="logo-normal">
+								<a class="navbar-brand" href="index.html"><img src="img/logo/logo.png" alt="Logo" style="width: 260px;height: 30px;"></a>
+							</div>
+						</div>
+
+						<div id="navbar" class="navbar-collapse collapse">
+							<ul class="nav navbar-nav navbar-right">
+								<li><a href="index.html" class="active">Início</a></li>
+								
+								<li class="dropdown hassubmenu">
+									<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Sobre Nós <span class="caret"></span></a>
+									<ul class="dropdown-menu" role="menu">
+										<li><a href="blog.html">Informações Úteis</a></li>
+										<li><a href="Sobre">Quem Somos</a></li>
+										<li><a href="Serviço.html">Nosso Serviços</a></li>
+										<li><a href="blog-1.html">Histórico</a></li>
+									</ul>
+								</li>
+								
+								
+								<li class="dropdown hassubmenu">
+									<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Loja <span class="caret"></span></a>
+									<ul class="dropdown-menu" role="menu">
+										<li class="dropdown hassubmenu">
+											<li class="dropdown-header">Móvel</li>
+											<a href="shop.html" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Móveis <span class="fa fa-angle-down"></span></a>
+											<ul class="dropdown-menu smenu" role="menu">
+												<li><a href="Loja.html">Acessórios</a></li>
+												<li><a href="Loja_movel.">Smartphone</a></li>
+												<li><a href="Loja_movel.html">Apple</a></li>
+												<li><a href="Loja_movel.html">Samsung</a></li>
+												<li><a href="Loja_movel.html">Promoção</a></li>
+											</ul>
+										</li>
+										
+										<li class="dropdown hassubmenu">
+											<a href="shop.html" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Roupas <span class="fa fa-angle-down"></span></a>
+											<ul class="dropdown-menu smenu" role="menu">
+												<li><a href="Loj_roupa.html">Calça</a></li>
+												<li><a href="Loja_roupa.html">Calções</a></li>
+												<li><a href="Loja_roupa.html">Camisa</a></li>
+												<li><a href="Loja_roupa.html">T'Shirt</a></li>
+												<li><a href="Loja_roupa.html">Roupas Sóciais</a></li>
+												<li><a href="Loja_roupa.html">Promoção</a></li>
+											</ul>
+										</li>
+									</ul>
+								</li>
+								<li><a href="Loja_hustle.html">Hustle</a></li>
+								<li class="dropdown hassubmenu">
+									<a href="Noticia.html" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Notícias <span class="caret"></span></a>
+									<ul class="dropdown-menu" role="menu">
+										<li><a href="Modelo.html">Novos Modelos</a></li>
+										<li><a href="Dica.html">Dicas e Guias</a></li>
+									</ul>
+								</li>
+								<li><a href="FAQ.html">FAQ</a></li>
+								<li><a href="Contacto.html">Contacto</a></li>
+								
+								<li class="iconitem"><a href="#" data-toggle="modal" data-target="#login-modal"><i class="fa fa-search"></i></a></li>
+							
+								<li class="iconitem"><a href="#" class="shopicon btn btn-info btn-lg" data-toggle="modal" data-target="#myModal"><i class="fa fa-shopping-basket"></i> &nbsp;(0)</a></li>
+							</ul>
+						</div>
+					</nav><!-- end navbar -->
+				</div><!-- end container -->
+		   
+		</header>
+		
+		<section id="home" class="video-section js-height-full">
+            <div class="overlay"></div>
+            <div class="home-text-wrapper relative container">
+                <div class="home-message">
+                    <p>Fornecemos Produtos de Qualidade 
+					   <!--Aprendendo Sistema de Gestão--></p>
+                    <small>A Kupanda fornecer a comercialização de produtos e serviço de alta qualidade, proporcionando 
+							credibilidade e segurança aos clientes com intuito de sermos reconhecidos como a melhor parceria no segmento. Vendas de diversos tal como móveis, componentes electronicos, Vendas de Roupas,
+							e oferecemos Serviços para computadores,Serviços móveis e muito mais...</small>
+					<div class="btn-wrapper">
+                        <div class="text-center">
+                            <a href="#" class="btn btn-primary wow slideInLeft">Ler Mais</a> &nbsp;&nbsp;&nbsp;<a href="#" class="btn btn-default wow slideInRight">Comprar Agora</a>
+                        </div>
+                    </div><!-- end row -->
+                </div>
+            </div>
+            <div class="slider-bottom">
+                <span>Explore <i class="fa fa-angle-down"></i></span>
+            </div>
+        </section>
+	
+	<section id="produto">
+		
+		<div class="produto-container">
+			
+			<div class="barra text-center">
+				<h1 class="heading">Artigos Recentes</h1>
+				<div class="heading-underline"></div>
+			</div>
+			
+			<h2 class="title">Telemovel & Acessórios</h2>
+			
+			<div class="produto-slider owl-carousel owl-theme">
+				
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+										<h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+				
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc1.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc2.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+				
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc3.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc4.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+
+			</div>
+			
+			<hr class="invis">
+			
+		</div>
+		
+	</section>
+	
+	<section id="produto">
+		
+		<div class="produto-container">
+			
+			<h2 class="title">Camisas & Calças</h2>
+			
+			<div class="produto-slider owl-carousel owl-theme">
+				
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+										<h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+				
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc1.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc2.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+				
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc3.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+
+				<div class="caro-item">
+					<div class="course-box">
+						<div class="teammembers">
+                            <div class="entry">
+                                <img src="img/pc4.jpg" alt="" class="img-responsive">
+                                <div class="magnifier">
+                                    <div class="visible-buttons1 teambuttons">
+                                        <h1 class="infoprod text-center">Informações do Produto</h1>
+                                        <p>We’re committed to work and play our client meeting room transforms  into a table tennis into a table tennis into a table tennis</p>
+                                        <div class="social-links">
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Comprar"><i class="fa fa-shopping-cart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Adoro"><i class="fa fa-heart"></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Partilhar"><i class="fa fa-random" ></i></a>
+                                            <a href="#" data-toggle="tooltip" data-placement="bottom" title="Ver"><i class="fa fa-search" ></i></a>
+                                        </div><!-- end social -->
+                                    </div>
+                                </div>
+                            </div><!-- end box -->
+                            
+							<!-- end details -->
+							<div class="course-footer clearfix">
+								<div class="course-details">
+									<h4>
+										<small><a href="#" title="">PHP Coding</a></small>
+									</h4>
+								</div><!-- end details -->
+								<div class="pull-left">
+									<ul class="list-inline">
+										<li><a href="#"><i class="fa fa-shopping-basket"></i> Add na Carrinha</a></li>
+									</ul>
+								</div><!-- end left -->
+
+								<div class="pull-right">
+									<ul class="list-inline">
+										<li><a href="#">90.00KZ</a></li>
+									</ul>
+								</div><!-- end left -->
+							</div><!-- end footer -->
+							
+                        </div><!-- end teammembers -->
+					</div><!-- end box -->
+				</div><!-- end col -->
+
+			</div>
+		</div>
+		
+	</section>
+	
+	<section class="section db p120">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="tagline-message text-center">
+						<h3>Veja algumas informações úteis da nossa empresa!</h3>
+					</div>
+				</div><!-- end col -->
+			</div><!-- end row -->
+		</div><!-- end container -->
+	</section><!-- end section -->
+
+	<section class="section gb nopadtop">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-3">
+					<div class="box m30">
+						<i class="flaticon-computer-tool-for-education"></i>
+						<h4>Sobre nós</h4>
+						<p>A primeira missão do Kupanda web é fornecer a comercialização 
+						de produtos e serviço de alta qualidade.</p>
+						<a href="#" class="readmore">Ler mais</a>
+					</div>
+				</div><!-- end col -->
+
+				<div class="col-md-6">
+					<div class="box m30">
+						<i class="flaticon-monitor-tablet-and-smartohone"></i>
+						<h4>Nossos serviços</h4>
+						<p>Oferecemos um trabalho personalizado de acordo com cada perfil. 
+						Conheça um pouco mais dos serviços Prestamos serviço para telefones 
+						celular e iPads, nós somos o seu melhor médico de laptop.</p>
+						<a href="#" class="readmore">Ler mais</a>
+					</div>
+				</div><!-- end col -->
+
+				<div class="col-md-3">
+					<div class="box m30">
+						<i class="flaticon-download-business-statistics-symbol-of-a-graphic"></i>
+						<h4>Nossos Trabalhos</h4>
+						<p>A melhor forma de conhecer a qualidade dos nossos serviços é através daqueles com quem trabalhamos.</p>
+						<a href="#" class="readmore">Ler mais</a>
+					</div>
+				</div><!-- end col -->
+			</div><!-- end row -->
+
+			<hr class="invis">
+
+			<div class="row">
+				<div class="col-md-6">
+					<div class="box">
+						<i class="flaticon-html5"></i> <i class="flaticon-css-3"></i>
+						<h4>FAQ</h4>
+						<p>Saiba sobre: Informações de envio, Informações de pagamento, 
+						Envio grátis, Suporte ao produto, Disponibilidade de produto.</p>
+						<a href="#" class="readmore">Ler mais</a>
+					</div>
+				</div><!-- end col -->
+
+				<div class="col-md-6">
+					<div class="box">
+						<i class="flaticon-html-coding"></i>
+						<h4>Contatos</h4>
+						<p>Entre em contato conosco para tirar dúvidas, resolver problemas e 
+						dar sugestões. Procuraremos lhe atender da melhor forma.</p>
+						<a href="#" class="readmore">Ler mais</a>
+					</div>
+				</div><!-- end col -->
+			</div><!-- end row -->
+		</div><!-- end container -->
+	</section>
+
+	<!----<div class="grid-info">
+		<div id="grid-info">
+			
+			<div class="info col-md-3">
+				<div class="info-top">
+					<img src="img/servico.png" alt="Sobre">
+				</div>
+				<div class="info-bottom">
+					<div><h1>Serviços</h1></div>
+					<div>
+						<p>Oferecemos um trabalho personalizado de acordo com cada perfil. Conheça um pouco mais dos serviços
+						</p>
+					</div>
+					<Button><a href="Servico.html" class="readmore">Saber Mais</a></Button>
+				</div>
+			</div>
+			
+			<div class="info col-md-3">
+				<div class="info-top">
+					<img src="img/Manager.png" alt="Sobre">
+				</div>
+				<div class="info-bottom">
+					<div><h1>Nossos Trabalhos</h1></div>
+					<div>
+						<p>A melhor forma de conhecer a qualidade dos nossos serviços é através daqueles com quem trabalhamos</p>
+					</div>
+					<Button><a href="Sobre.html" class="readmore">Saber Mais</a></Button>
+				</div>
+			</div>
+			
+			<div class="info col-md-3">
+				<div class="info-top">
+					<img src="img/phone1.png" alt="Sobre">
+				</div>
+				<div class="info-bottom">
+					<div><h1>Contatos</h1></div>
+					<div>
+						<p>Entre em contaco conosco para tirar dúvidas resolver problemas e dar sugestões</p>
+					</div>
+					<Button><a href="Contacto.html" class="readmore">Saber Mais</a></Button>
+				</div>
+			</div>
+			
+			<div class="info col-md-3">
+				<div class="info-top">
+					<img src="img/phone1.png" alt="Sobre">
+				</div>
+				<div class="info-bottom">
+					<div><h1>Contacto</h1></div>
+					<div>
+						<p>Humanos reias prontos para ajudá-lo 24/7 por dia,
+						Contacta-nós para ter o maior esclarecimento.
+						</p>
+					</div>
+					<Button><a href="Contacto.html" class="readmore">Saber Mais</a></Button>
+				</div>
+			</div>
+		
+		</div>
+	</div>
+	
+	-----------------------------------------------------------------------
+	---------------------------------TESTEMUNHA------------------------------------
+	---------------------------------------------------------------------------->
+	<section id="testemunhas">
+		
+		<div class="container">
+			<div class="barra text-center" style="margin-bottom: 0; color: #fff;">
+				<h1 class="heading">Testemunhas</h1>
+				<div class="heading-underline"></div>
+			</div>
+			<div class="testemunhas p-60 owl-carousel owl-theme">
+				
+				<div class="profile_card">
+					<div class="img_area">
+						<img src="img/item-02.jpg" alt="Banner1">
+					</div>
+					
+					<div class="img_text">
+						<h2>Nome Completo</h2>
+						<h3>Assunto</h3>
+						<p>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</p>
+						<hr>
+						<p>
+							The atmosphere in Chania has a touch of Florence and Venice
+							The atmosphere in Chania.
+						</p>
+					</div>
+				
+				</div>
+			
+				<div class="profile_card">
+					<div class="img_area">
+						<img src="img/item-02.jpg" alt="Banner1">
+					</div>
+					
+					<div class="img_text">
+						<h2>Chania</h2>
+						<h3>The atmosphere in</h3>
+						<p>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</p>
+						<hr>
+						<p>
+							The atmosphere in Chania has a touch of Florence and Venice
+							The atmosphere in Chania.
+						</p>
+					</div>
+				
+				</div>
+			
+				<div class="profile_card">
+					<div class="img_area">
+						<img src="img/item-02.jpg" alt="Banner1">
+					</div>
+					
+					<div class="img_text">
+						<h2>Chania</h2>
+						<h3>The atmosphere in</h3>
+						<p>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</p>
+						<hr>
+						<p>
+							The atmosphere in Chania has a touch of Florence and Venice
+							The atmosphere in Chania.
+						</p>
+					</div>
+				
+				</div>
+			
+				<div class="profile_card">
+					<div class="img_area">
+						<img src="img/item-02.jpg" alt="Banner1">
+					</div>
+					
+					<div class="img_text">
+						<h2>Chania</h2>
+						<h3>The atmosphere in</h3>
+						<p>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</p>
+						<hr>
+						<p>
+							The atmosphere in Chania has a touch of Florence and Venice
+							The atmosphere in Chania.
+						</p>
+					</div>
+				
+				</div>
+			
+				<div class="profile_card">
+					<div class="img_area">
+						<img src="img/item-02.jpg" alt="Banner1">
+					</div>
+					
+					<div class="img_text">
+						<h2>Chania</h2>
+						<h3>The atmosphere in</h3>
+						<p>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+							<i class="fa fa-star"></i>
+						</p>
+						<hr>
+						<p>
+							The atmosphere in Chania has a touch of Florence and Venice
+							The atmosphere in Chania.
+						</p>
+					</div>
+				
+				</div>
+			
+			</div>
+			
+		</div>
+				
+	</section>
+	<!---------------------------------------------------------------------------
+	---------------------------------FIN-TESTEMUNHA------------------------------
+	---------------------------------------------------------------------------->
+	
+	<section class="section bgcolor1">
+		<div class="container">
+			<a href="#">
+			<div class="row callout">
+				<div class="col-md-4 text-center">
+					<h3><sup>KZ</sup>100.000</h3>
+					<h4>Essa é a grande Promoção da semana!</h4>
+				</div><!-- end col -->
+
+				<div class="col-md-8">
+					<p class="lead">Por apenas 100.000KZ vai poder ter em sua pose,um telemovel de qualidade, para poder se comunicar com a família e os amigos e muito mais. </p>
+				</div>
+			</div><!-- end row -->
+			</a>
+		</div><!-- end container -->  
+	</section>
+	
+	<!---------------------------------------------------------------------------
+	----------------------------COLABORADORES------------------------------------
+	---------------------------------------------------------------------------->
+	
+	<div class="colaboradores">
+		<div class="colaboradores-slider owl-carousel owl-theme">
+			<div><img src="img/colaboradores/1.png" alt="Colaboradores"></div>
+			<div><img src="img/colaboradores/2.png" alt="Colaboradores"></div>
+			<div><img src="img/colaboradores/3.png" alt="Colaboradores"></div>
+			<div><img src="img/colaboradores/4.jpg" alt="Colaboradores"></div>
+			<div><img src="img/colaboradores/5.png" alt="Colaboradores"></div>
+			<div><img src="img/colaboradores/6.png" alt="Colaboradores"></div>
+		</div>
+	</div>
+	
+	<!---------------------------------------------------------------------------
+	----------------------------FIN-COLABORADORES--------------------------------
+	---------------------------------------------------------------------------->
+	
+	
+	
+</main>
+
+<!-------------------------FOOTER---------------------------->
+<footer class="section footer noover">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-3 col-md-3">
+				<div class="widget clearfix">
+					<h3 class="widget-title">Serviços</h3>
+					<div class="list-widget">   
+						<ul>
+							<li><a href="#">Revenda de Movel</a></li>
+							<li><a href="#">Revenda de Movel</a></li>
+							<li><a href="#">Revenda de Movel</a></li>
+							<li><a href="#">Revenda de Movel</a></li>
+						</ul>
+					</div><!-- end list-widget -->
+				</div><!-- end widget -->
+			</div><!-- end col -->
+
+			<div class="col-lg-3 col-md-3">
+				<div class="widget clearfix">
+					<h3 class="widget-title">Suportes</h3>
+					<div class="list-widget">   
+						<ul>
+							<li><a href="FAQ.html">Central de Ajuda</a></li>
+							<li><a href="FAQ.html">Termos e Condições</a></li>
+							<li><a href="FAQ.html">FAQ</a></li>
+							<li><a href="FAQ">Politica & Privacidade</a></li>
+						</ul>
+					</div><!-- end list-widget -->
+				</div><!-- end widget -->
+			</div><!-- end col -->
+			
+			<div class="col-lg-3 col-md-3">
+				<div class="widget clearfix">
+					<h3 class="widget-title">Área do Cliente</h3>
+					<div class="list-widget">   
+						<ul>
+							<li><a href="#" <!--class="readmore"-->Afiliados</a></li>
+							<li><a href="#">Entrar</a></li>
+							<li><a href="#">Pagamentos</a></li>
+							<li><a href="#">Ver Carrinho</a></li>
+						</ul>
+					</div><!-- end list-widget -->
+				</div><!-- end widget -->
+			</div><!-- end col -->
+			
+			<div class="col-lg-3 col-md-3">
+				<div class="widget clearfix">
+					<h3 class="widget-title">Método de Pagamento</h3>
+					<div class="social">
+						<img src="img/pagamento/Visa.png" alt="Metodo1">  
+						<img src="img/pagamento/AmEx.png" alt="Metodo1">  
+						<img src="img/pagamento/Bank Cards.png" alt="Metodo1">  
+						<img src="img/pagamento/Discover.png" alt="Metodo1">  
+						<img src="img/pagamento/Mastercard.png" alt="Metodo1">  
+					</div><!-- end social -->
+				</div><!-- end widget -->
+			</div><!-- end left -->
+			
+			<div class="col-lg-2 col-md-2">
+				<div class="widget clearfix">
+					<h3 class="widget-title">Siga-nos</h3>
+					<div class="social">
+						<a class="facebook" href="#" data-tooltip="tooltip" data-placement="bottom" title="Facebook"><i class="fa fa-facebook"></i></a>              
+						<a class="twitter" href="#" data-tooltip="tooltip" data-placement="bottom" title="Twitter"><i class="fa fa-twitter"></i></a>
+						<a class="google" href="#" data-tooltip="tooltip" data-placement="bottom" title="Google Plus"><i class="fa fa-google-plus"></i></a>
+						<a class="linkedin" href="#" data-tooltip="tooltip" data-placement="bottom" title="Linkedin"><i class="fa fa-linkedin"></i></a>
+						<a class="pinterest" href="#" data-tooltip="tooltip" data-placement="bottom" title="Pinterest"><i class="fa fa-pinterest"></i></a>
+					</div><!-- end social -->
+				</div><!-- end widget -->
+			</div><!-- end left -->
+			
+		</div><!-- end row -->
+	</div><!-- end container -->
+</footer><!-- end footer -->
+
+<div class="copyrights">
+	<div class="container">
+		<div class="clearfix">
+			<div class="pull-left">
+				<div class="cop-logo">
+					<a href="Kupanda.html"><img src="img/logo/logo.png" alt="logo" style="width: 280px;height: 28px;"></a>
+				</div>
+			</div>
+
+			<div class="pull-right">
+				<div class="footer-links">
+					<ul class="list-inline">
+						<li>&copy Todos os direitos reservados | Plataforma desenvolvido pela Kupanda 2021-2022 : <a href="Kupanda.html">Kupanda</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div><!-- end container -->
+</div><!-- end copy -->
+ 
+	<!-- jQuery Files -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/animate.js"></script>
+    <script src="js/custom.js"></script>
+    <script src="js/custom.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/slider.js"></script>
+    
+	<!-- VIDEO BG PLUGINS -->
+    <script src="js/videobg.js"></script>
+	
+</body>
+</html>
