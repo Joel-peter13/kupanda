@@ -1,0 +1,364 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+a {
+	list-style: none;
+	text-decoration: none;
+	color: #555;
+}
+p { font-family: calibri, Century gothic; color: #555;}
+li {list-style: none;} 
+
+/*------------------DIRETO------------------------*/
+
+.disciplina  {
+	display: grid;
+	grid-template-columns: 240px 1fr;
+	grid-gap: 0px;
+	width: 100%;
+	margin: 0 auto;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+
+/*-------------------NAVEGAÇÃO--------------------*/
+
+.closebtn {
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  float: right;
+  right: 0;
+  top: 0;
+  color: #333;
+}
+.closebtn:hover {
+    color: #e84;
+}
+
+.closebtn1 {
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  float: right;
+  padding: 2px;
+  font-size: 30px !important;
+  right: 7px;
+  top: 0;
+  color: #777;
+}
+.closebtn1:hover {
+    color: #444;
+}
+
+/*------------------------------------------------*/
+/*-----------------------------------------------*/
+
+.responsivo {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 10px;
+  width: 240px;
+  height: 100%; 
+  padding-top: 15px;
+  padding-bottom: 40px;
+  background: #f1f1f1;
+}
+#curso {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-gap: 10px;
+}
+.curso {
+  width: 220px;
+  height: 100%; 
+}
+
+.curso h1{
+  width: 204px;
+  font-weight: 500;
+  font-size: 18px;
+  font-family: "Segoe UI",arial,calibri, sans-serif;
+  color: #333;
+  padding-left: 16px;
+  margin: -4px 0 8px 0;
+}
+.curso a{
+	display: block;
+	text-decoration: none;
+	padding: 3px 2px 3px 24px;
+	font-size: 17px;
+	font-family: calibri, arial, sans-serif;
+	background-color: transparent;
+	color: #000;
+}
+.curso a:active {
+	background: #f79453;
+}
+.curso a:hover{
+	background: #cecece;
+}
+.curso a span{
+	font-family: calibri, sans-serif;
+  color: #555;
+  font-size: 16px;
+}
+.curso a span:hover{
+	color: #111;
+}
+
+.total {
+	float: right;
+}
+
+/*-------------------------------------------------*/
+/*-------------------------------------------------*/
+/*-------------------------------------------------*/
+/*-------------------------------------------------*/
+
+/*-------------------TABS-MENUS----------------------*/
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 10px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+
+/*------------------PESQUISA-----------------------*/
+
+#pesquisa {
+	width: 100%;
+    text-align: center;
+    align-items: center;
+    background: #00bfffa6;
+    padding: 5px 0;
+    margin-bottom: 20px;
+}
+
+#pesquisa input[type=search] {
+    width:  330px;
+    box-sizing: border-box;
+    border: 1px solid #00bfff;
+    border-radius: 4px;
+    font-family: calibri, arial, sans-serif;
+    font-size: 15px;
+    background-color: #fff;
+    background-image: url(../img/Search0.png);
+    background-position: 6px 7px;
+    background-repeat: no-repeat;
+    background-size: 18px 18px;
+    padding: 7px 5px 7px 30px;
+}
+
+/*-------------------PREçO-FINAL----------------------*/
+
+.Carrinho {}
+.Carrinho a{
+	background: #023242;
+	display: flex;
+	align-items: center;
+	height: 10px;
+    padding: 12px;
+}
+.Carrinho a li{
+	font-family: calibri, sans-serif;
+	font-size: 15px;
+	float: left;
+	color: #fff;
+}
+.Carrinho a .icon{
+	width: 24px;
+	height: 24px;
+	margin-left: 3px;
+}
+
+.Carrinho a .icon img{
+	width: 100%;
+	height: 100%;
+}
+
+/*------------------CATEGORIA-----------------------*/
+
+.grid {
+	width: 100%;
+	margin: 0 auto;
+	margin-bottom: 50px;
+	margin-top: 20px;
+}
+.comprar {
+	display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+    width: 98%;
+    margin: 0 auto;
+}
+.mercado {
+	width: 100%;
+    height: 100%;
+    background: #fff;
+    border: 1px solid #ededed;
+    border-radius: 0 0 2px 2px;
+    box-shadow: 2px 3px 6px #ddd;
+}
+
+.mercado-conteudo {
+	display: flex;
+    flex-direction: column;
+}
+
+.mercado-conteudo img{
+	width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 4px #888;
+}
+
+.mercado-info {
+	padding: 1px 5px 6px;
+}
+.mercado-info p{
+	font-family: calibri, arial, sans-serif;
+    font-size: 13px;
+	color: #023242;
+}
+.mercado-info a{
+	font-family: calibri, arial, sans-serif;
+    font-size: 13px;
+	color: #023242;
+}
+.mercado-info a:hover{color: #00bfff;}
+
+.presario {padding-bottom: 5px;}
+.presario p span{
+	color: #023242;
+	font-family: calibri,belgrad,Helvetica,Arial,sans-serif;
+	font-size: 13px;
+	text-decoration: line-through;
+	margin-right: 8px;
+}
+.presario p{
+	text-align: center;
+	color: #023242;
+	font-family: calibri,belgrad,Helvetica,Arial,sans-serif;
+	font-size: 13px;
+}
+
+.mercado-botao {
+	display: grid;
+	margin: 0 auto; 
+}
+
+.mercado-botao button{
+	display: grid;
+	border: none;
+    border-radius: 2px;
+    background: #00bfff;
+    color: #fff;
+	cursor: pointer;
+    padding: 6px 10px;
+    font-family: arimo, calibri, arial, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+/*------------------VER MAIS-----------------------*/
+
+.mais-mercado {
+	width: 100%;
+	margin: 0 auto;
+	text-align: center;
+    margin: 20px 0;
+}
+
+.btn-mais {
+	border: none;
+}
+.btn-mais a{
+    border-radius: 2px;
+    background: #00bfff;
+    color: #fff;
+    padding: 10px 30px;
+    font-family: calibri, arial, sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+/*--------------------ANIMATION STYLE----------------------*/
+
+.zoom {
+	z-index: 20;
+	position: absolute;
+	top: 40px;
+	right: 34%;
+	width: 40px;
+	height: 30px;
+	opacity: 0;
+	animation: zoom 3s ease forwards;
+}
+
+@keyframes zoom{
+	0%{opacity: 0}
+	50%{opacity: 1}
+	100%{opacity: 0; right: 50px}
+}
+
+
+/*--------------------PÁGINAS----------------------*/
+
+.page {
+	text-align: center;
+	margin-top: 40px;
+	border-top: 1px solid #ccc;
+  padding-top: 30px;
+}
+ul.pagination {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+}
+
+ul.pagination li {display: inline;}
+
+ul.pagination li a {
+    color: #023242;
+    float: left;
+    padding: 7px 16px;
+    margin-left: 3px;
+    text-decoration: none;
+    transition: background-color .3s;
+    border: 1px solid #ddd;
+	font-family: calibri, arial, sans-serif;
+    font-size: 15px;
+}
+
+.pagination li:first-child a {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.pagination li:last-child a {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+ul.pagination li a.active {
+    background-color: #023242;
+    color: #fff;
+    border: 1px solid #023242;
+}
+
+ul.pagination li a:hover:not(.active) {background-color: #ddd;}
+
+
+/*--------------------------------------------------------*/
+/*--------------------------------------------------------*/
+/*--------------------------------------------------------*/
+/*--------------------------------------------------------*/
+/*--------------------------------------------------------*/
+
+
+@media screen and (max-width:1150px){}
+
+

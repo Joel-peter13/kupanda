@@ -1,0 +1,463 @@
+
+
+*{
+	margin: 0;
+	padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+/*
+body {
+	width: 100%;
+  background-image: url('../img/logo/imil_png.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0,0,0,0.6);
+  background-blend-mode: color;
+}*/
+
+.Login {
+	width: 80%;
+	height: 95%;
+	margin: 0 auto;
+	margin-top: 20px;
+	margin-bottom: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0px 0px 6px 0px #ccc;
+	background: #fff;
+}
+
+.conteudo{
+	width: 60%;
+	margin: 0 auto;
+	margin-top: 40px;
+	margin-bottom: 100px;
+	display: grid;
+    grid-gap: 6px;
+}
+.conteudo h1{
+	font-family: arimo, calibri, sans-serif;
+    font-size: 22px;
+	color: #666;
+}
+.conteudo p{
+	font-family: arimo, calibri, sans-serif;
+    font-size: 16px;
+	color: #666;
+}
+.conteudo span{
+	color: #5dca4f;
+}
+
+.conta  {
+	width: 50%;
+	margin: 0 auto;
+}
+.nome  {
+	width: 100%;
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+}
+
+#nome{
+	display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+input[type=text], input[type=password] {
+    width: 98%;
+    padding: 5px;
+    display: inline-block;
+	border: none;
+    border-bottom: 1px solid #ccc;
+	cursor: pointer;
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #555;
+	margin-bottom: 15px;
+}
+.submit {
+    width: 100%;
+    padding: 7px 0;
+    display: inline-block;
+	border: none;
+    border: 1px solid #5dca4f;
+	border-radius: 2px;
+	background-color:  #5dca4f;
+	cursor: pointer;
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #f1f1f1;
+	margin-bottom: 15px;
+}
+.submit:hover{
+    border-bottom: 1px solid #3bb53b;
+	background-color:  #3bb53b;
+}
+
+.img {
+    text-align: center;
+	width: 100%;
+    margin: 80px 0 40px 0;
+}
+.img img {
+    width: 160px;
+	height: 160px;
+}
+
+.conta  span{
+	font-family: calibri;
+	font-size: 15px;
+	color: #666;
+	align-items: center;
+}
+.conta  span img{
+	width: 20px;
+	height: 20px;
+}
+
+.indicacoes {
+	display: grid;
+    grid-gap: 6px;
+}
+.indicacoes p{
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #666;
+}
+.indicacoes a{cursor: pointer; color: #5dca4f;}
+
+.regulamento-escolar .conta  {
+	width: 65%;
+	margin: 0 auto;
+}
+.regulamento-escolar .conta  span{
+	width: 85%;
+	font-family: calibri;
+	font-size: 15px;
+	color: #555;
+	align-items: center;
+	display: flex;
+}
+.regulamento-escolar .conta  span img{
+	width: 18px;
+    height: 16px;
+    display: flex;
+    margin-right: 5px;
+}
+
+/*------------------------------UPLOAD------------------------------*/
+.cadastro {
+	width: 80%;
+	margin: 0 auto;
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+button {
+	
+}
+.cadastro .button{
+	width: 150px;
+	border-radius: 5px;
+	background-color: #4ad24a;
+	border: 1px solid #4ad24a;
+	border-radius: 2px;
+	cursor: pointer;
+    margin: 5px 0;	
+	padding: 5px 20px;
+    color: #f1f1f1;
+	font-family: calibri, ariel;
+	font-size: 18px;
+}
+
+.cadastro button:hover {
+	background-color: #3bb53b;
+}
+
+span.psw {
+    float: right;
+    padding-top: 16px;
+}
+
+/*------------------------------LOGIN-UPLOAD------------------------------*/
+
+/* The Modal (background) */
+.regulamento {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.regulamento-container {
+	position: relative;
+    background-color: #fefefe;
+    margin: 60px auto 17px auto;
+    border: 1px solid #888;
+    width: 45%; 
+}
+
+.regulamento-titulo p{
+	font-family: calibri, arial, sans-serif;
+	font-size: 18px;
+	color: #555;
+	font-weight: bold;
+}
+
+.regulamento-escolar {
+	width: 95%;
+	margin: 0 auto;
+	margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.regulamento-escolar li {
+	border: 1px solid #ccc;
+	list-style: none;
+    padding: 10px 0;
+    margin: 5px 0;
+	text-align: center;
+	box-shadow: 1px 1px 4px 0px #ccc;
+}
+
+.regulamento-escolar li:hover{
+	box-shadow: 2px 2px 4px 0px #ccc;
+}
+.regulamento-escolar li  a{
+	text-decoration: none;
+	list-style: none;
+	font-family: calibri, arial, sans-serif;
+	font-size: 18px;
+	color: #555;
+	padding: 10px ;
+}
+
+/* The Close Button (x) */
+.close {
+    position: absolute;
+    right: 20px;
+    top: 8px;
+    color: #555;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: #e84;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 800px){
+	
+.Login {
+	width: 90%;
+	height: 100%;
+	margin: 0 auto;
+	margin-top: 20px;
+	margin-bottom: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0px 0px 6px 0px #ccc;
+	background: #fff;
+}
+
+.conta  {
+	width: 80%;
+	margin: 0 auto;
+}
+.nome  {
+	width: 100%;
+	align-items: center;
+}
+#nome  {
+	display: flex;
+	justify-content: space-between;
+}
+.nome  span{
+	align-items: center;display: flex;
+}
+.nome  span img{
+	width: 20px;
+	height: 20px;
+}
+
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 5px;
+    display: inline-block;
+	border: none;
+    border-bottom: 1px solid #ccc;
+	cursor: pointer;
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #555;
+	margin-bottom: 15px;
+	margin-left: 8px;
+}
+
+.submit {
+    width: 100%;
+    padding: 5px;
+    display: inline-block;
+	border: none;
+    border-bottom: 1px solid #4ad24a;
+	border-radius: 2px;
+	background-color:  #4ad24a;
+	cursor: pointer;
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #f1f1f1;
+	margin-top: 15px;
+	margin-bottom: 15px;
+}
+.submit:hover{
+    border-bottom: 1px solid #3bb53b;
+	background-color:  #3bb53b;
+}
+
+.img {
+    text-align: center;
+	width: 100%;
+	height: 100%;
+    margin: 50px 0 50px 0;
+}
+.img img {
+    width: 200px;
+	height: 200px;
+}
+
+.conta  span{
+	font-family: calibri;
+	font-size: 15px;
+	color: #555;
+	align-items: center;
+}
+
+
+
+
+/*------------------------------UPLOAD------------------------------*/
+.cadastro {
+	width: 80%;
+	height: 100%;
+	margin: 0 auto;
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+button {
+	
+}
+.cadastro .button{
+	width: 150px;
+	border-radius: 5px;
+	background-color: #4ad24a;
+	border: 1px solid #4ad24a;
+	border-radius: 2px;
+	cursor: pointer;
+    margin: 5px 0;	
+	padding: 5px 20px;
+    color: #f1f1f1;
+	font-family: calibri, ariel;
+	font-size: 15px;
+}
+
+.cadastro button:hover {
+	background-color: #3bb53b;
+}
+
+span.psw {
+    float: right;
+    padding-top: 16px;
+}
+
+
+/*------------------------------LOGIN-UPLOAD------------------------------*/
+
+/* The Modal (background) */
+.regulamento {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.regulamento-container {
+	position: relative;
+    background-color: #fefefe;
+    margin: 20px auto 20px auto;
+    border: 1px solid #888;
+    width: 90%; 
+}
+
+.regulamento-titulo p{
+	font-family: calibri, arial, sans-serif;
+	font-size: 18px;
+	color: #555;
+	font-weight: bold;
+}
+
+.regulamento-escolar {
+	width: 95%;
+	margin: 0 auto;
+	margin-top: 56px;
+    margin-bottom: 50px;
+}
+
+.regulamento-escolar li {
+	border: 1px solid #ccc;
+	list-style: none;
+    padding: 10px 0;
+    margin: 5px 0;
+	text-align: center;
+	box-shadow: 1px 1px 4px 0px #ccc;
+}
+
+.regulamento-escolar li:hover{
+	box-shadow: 2px 2px 4px 0px #ccc;
+}
+.regulamento-escolar li  a{
+	text-decoration: none;
+	list-style: none;
+	font-family: calibri, arial, sans-serif;
+	font-size: 18px;
+	color: #555;
+	padding: 10px ;
+}
+
+/* The Close Button (x) */
+.close {
+    position: absolute;
+    right: 20px;
+    top: 8px;
+    color: #555;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: #e84;
+    cursor: pointer;
+}
+
+
+}
+
+
+

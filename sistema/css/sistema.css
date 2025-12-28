@@ -1,0 +1,782 @@
+
+*{
+	margin: 0;
+	padding: 0;
+}
+
+/******************************************
+IMPORT
+******************************************/
+
+@font-face {
+    font-family: "Flaticon";
+    src: url("../fonts/Flaticon.eot");
+    src: url("../fonts/Flaticon.eot?#iefix") format("embedded-opentype"), url("../fonts/Flaticon.woff") format("woff"), url("../fonts/Flaticon.ttf") format("truetype"), url("../fonts/Flaticon.svg#Flaticon") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+    @font-face {
+        font-family: "Flaticon";
+        src: url("../fonts/Flaticon.svg#Flaticon") format("svg");
+    }
+}
+
+[class^="flaticon-"]:before,
+[class*=" flaticon-"]:before,
+[class^="flaticon-"]:after,
+[class*=" flaticon-"]:after {
+    font-family: Flaticon;
+    font-style: normal;
+}
+
+.flaticon-email:before {
+    content: "\f100";
+}
+
+.flaticon-map-with-position-marker:before {
+    content: "\f101";
+}
+
+.flaticon-share:before {
+    content: "\f102";
+}
+
+.flaticon-html5:before {
+    content: "\f103";
+}
+
+.flaticon-black-graduation-cap-tool-of-university-student-for-head:before {
+    content: "\f104";
+}
+
+.flaticon-computer-tool-for-education:before {
+    content: "\f105";
+}
+
+.flaticon-download-business-statistics-symbol-of-a-graphic:before {
+    content: "\f106";
+}
+
+.flaticon-arrows:before {
+    content: "\f107";
+}
+
+.flaticon-monitor-tablet-and-smartohone:before {
+    content: "\f108";
+}
+
+.flaticon-css-3:before {
+    content: "\f109";
+}
+
+.flaticon-online-course:before {
+    content: "\f10a";
+}
+
+.flaticon-coffee-cup:before {
+    content: "\f10b";
+}
+
+.flaticon-add:before {
+    content: "\f10c";
+}
+
+.flaticon-html-coding:before {
+    content: "\f10d";
+}
+
+
+
+/******************************************
+SKELETON
+******************************************/
+
+body {
+    background-color: #f6f6f6;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #a2a2a2;
+}
+
+body,
+p,
+li,
+a {
+    font-family: 'Roboto', sans-serif;
+}
+
+.course-details h4 a,
+.readmore,
+.testimonial strong,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #000;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    line-height: 1.5;
+}
+
+.cop-logo img,
+a {
+    color: #000;
+    text-decoration: none !important;
+    -webkit-transition: all ease 0.3s;
+    -moz-transition: all ease 0.3s;
+    transition: all ease 0.3s;
+}
+
+.cop-logo a {
+    color: #fff;
+}
+
+.check li:before {
+    content: "\f00c";
+    font-family: "FontAwesome";
+    font-size: 16px;
+    left: 0;
+    padding-right: 10px;
+    position: relative;
+    top: 2px;
+}
+
+.check li {
+    list-style: none;
+    margin-bottom: 8px;
+}
+
+.check li:last-child {
+    margin-bottom: 0;
+}
+
+.check {
+    margin-left: 0;
+    padding-left: 0
+}
+
+.check li a {}
+
+.authorbox,
+blockquote {
+    border: 0;
+    margin: 30px 0;
+    position: relative;
+    padding: 4rem 3rem;
+    font-family: 'Droid Serif', sans-serif;
+    font-style: italic;
+    border: 1px solid #eaeaea;
+    background-color: #f6f6f6;
+}
+
+blockquote:after {
+    content: "\f10e";
+    padding: 5px;
+    font-family: FontAwesome;
+    position: absolute;
+    bottom: 0px;
+    color: #f6f6f6;
+    font-size: 24px;
+    right: 10px;
+}
+
+blockquote:before {
+    content: "\f10d";
+    padding: 5px;
+    font-family: FontAwesome;
+    position: absolute;
+    top: 0;
+    color: #f6f6f6;
+    font-size: 24px;
+    left: 10px;
+}
+
+/******************************************
+HEADER
+******************************************/
+
+.dropdown-header {
+    display: block;
+    padding: 3px 20px;
+	font-family: calibri, arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.42857143;
+    color: #777;
+    white-space: nowrap;
+}
+
+.topbar {
+    background-color: #000;
+    margin-bottom: 0px;
+    padding: 10px 0 10px;
+}
+
+.topbar a,
+.topbar p {
+    color: #fff;
+    font-size: 14px;
+    margin: 0;
+}
+
+.topbar .text-left p {
+    margin-top: 3px;
+}
+
+.topbar .text-left i {
+    padding-right: 3px;
+}
+
+.header {
+    position: relative/*absolute*/;
+    z-index: 111;
+    left: 0;
+    top: 0;
+    right: 0;
+    padding: 0;
+    background-color: transparent;
+    text-decoration: none !important;
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition: all .3s ease-in-out;
+    -ms-transition: all .3s ease-in-out;
+    -o-transition: all .3s ease-in-out;
+    transition: all .3s ease-in-out;
+}
+
+.header.without-topbar {
+    padding: 30px 0;
+}
+
+.header-normal {
+    position: relative;
+    padding: 0 0 24px;
+    background-color: #fff;
+}
+
+.header-normal .navbar-default .nav>li>a {
+    color: #848484 !important;
+}
+
+.header.affix {
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    background-color: #000;
+    left: 0;
+    padding: 5px 0;
+    right: 0,
+}
+
+.header.header-normal.affix {
+    background-color: #ffffff;
+}
+
+.header.affix .topbar {
+    visibility: hidden;
+    opacity: 0;
+    display: none;
+}
+
+/*--acrescimo*/
+.container {
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+    background: rgba(0, 0, 0, 0.81) !important;
+}
+
+.navbar-default {
+    margin: 0;
+    background-color: transparent;
+    background: none;
+    border: 0;
+}
+
+.navbar-default .nav>li>a {
+    color: #fff !important;
+    text-transform: capitalize;
+    font-size: 15px;
+    font-weight: 500;
+    outline: none;
+}
+
+.navbar-nav .has-submenu .dropdown-menu li a {
+    padding: 14px 20px;
+}
+
+.navbar-default .dropdown-menu {
+    box-shadow: none;
+}
+
+.navbar-default .dropdown-menu li a {
+    color: #222;
+    font-size: 14px;
+}
+
+.navbar-default .fa-angle-right {
+    position: absolute;
+    right: 30px;
+}
+
+.navbar-brand img {
+    margin: 0 !important;
+}
+
+.social a {
+    font-size: 12px;
+    color: #fff !important;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 25px;
+    text-align: center;
+    border-radius: 1px;
+    margin-left: 2px;
+    height: 25px;
+    line-height: 25px;
+}
+
+.social a:hover {
+    opacity: 0.8;
+}
+
+.social img {
+    width: 60px;
+	height: 40px;
+}
+
+.navbar-default .navbar-nav .open .dropdown-menu>li>a,
+.navbar-default .navbar-nav>.open>a,
+.navbar-default .navbar-nav>.open>a:hover,
+.navbar-default .navbar-nav>.open>a:focus {
+    background-color: transparent !important;
+}
+
+.navbar-brand {
+    padding: 8px 10px 0 0;
+	font-size: 26px;
+    color: #fff !important;
+}
+
+.social a.facebook {
+    background-color: #3b5998;
+}
+
+.social a.pinterest {
+    background-color: #bd081c;
+}
+
+.social a.twitter {
+    background-color: #1da1f2;
+}
+
+.social a.google {
+    background-color: #34a853;
+}
+
+.social a.linkedin {
+    background-color: #0077b5;
+}
+
+
+/*****************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************/
+
+/******************************************
+SEGUNDO HEADER
+******************************************/
+
+
+.secundo-header {
+	height: 70px;
+    background: #023242;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-normal {}
+.logo-normal a{}
+.logo-normal a img{width: 260px;height: 30px;}
+
+.sair {padding-right: 60px;}
+.sair a{
+	font-family: calibri, sans-serif;
+    font-size: 18px;
+    color: #fff;
+    background: #05eaf4;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+.sair a i{}
+
+/******************************************
+TERCEIRO HEADER
+******************************************/
+
+.terceiro-header {
+	background: #000;
+}
+
+
+.navegador {
+	display: flex;
+    justify-content: space-between;
+	align-items: center;
+}
+.navegador ul{}
+.navegador ul li{}
+
+.nav>li>a:focus, .nav>li>a:hover {
+    text-decoration: none;
+    background-color: #05eaf4;
+}
+
+.navegador ul li a{
+	color: #fff;
+    font-size: 15px;
+    padding: 11px 12px;
+	font-family: calibri, sans-serif;
+    font-size: 16px;
+}
+
+.navegador ul li a i{
+	color: #fff;
+    padding-right: 4px;
+	font-size: 15px;
+}
+
+#pesquisar{
+	display: flex;
+    align-items: center;
+	width: 28%;
+}
+
+#pesquisar .form-control {border-radius: 4px 0 0 4px !important;}
+
+#pesquisar .pesquisar {
+    position: relative;
+}
+#pesquisar .pesquisar i{
+    background: #05eaf4;
+    padding: 10px 15px;
+    border-radius: 0 5px 5px 0;
+	color: #fff;
+    font-size: 14px;
+}
+
+/******************************************
+FILTRO MENU
+******************************************/
+
+.row {
+  margin: 10px -16px;
+}
+
+/* Add padding BETWEEN each column */
+.row,
+.row > .column {
+  padding: 8px;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 33.33%;
+  display: none; /* Hide all elements by default */
+}
+
+/* Clear floats after rows */ 
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Content */
+.content {
+  background-color: white;
+  padding: 10px;
+}
+
+/* The "show" class is added to the filtered elements */
+.show {
+  display: block;
+}
+ 
+ 
+
+
+.mlateral {
+	width: 100%;
+    padding: 50px;
+    margin: 0 auto;
+}
+
+.menu-lateral {
+    border-right: 1px solid #c9c9c9;
+    padding-right: 10px;
+    background: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.menu-lateral h3{
+    background: #222;
+    padding: 2px 8px;
+    color: #fff;
+	font-family: calibri, sans-serif;
+    font-size: 22px;
+}
+
+
+
+.menu-lateral button{
+    display: block;
+    text-decoration: none;
+    font-family: calibri, sans-serif;
+    font-size: 16px;
+    color: #444;
+	padding: 10px 0;
+	font-weight: unset;
+	text-align: left;
+}
+.menu-lateral button:hover, .btn.active {
+    background: #e9e9e9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+	box-shadow: none;
+}
+.menu-lateral button i{
+    font-size: 18px;
+    font-weight: bold;
+    padding-left: 8px;
+    color: #444;
+}
+
+ 
+.btn {
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #ddd;
+}
+
+.btn.active {
+  background-color: #666;
+  color: white;
+}
+/*****************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************
+******************************************/
+
+
+/******************************************
+BUTTONS
+******************************************/
+
+.btn {
+    border-radius: 0;
+    font-size: 13px;
+    border: 1px solid #fff;
+    font-weight: bold;
+    color: #ffffff;
+    padding: 10px 30px;
+    text-transform: capitalize;
+}
+
+.btn-transparent {
+    color: #ffffff;
+    border: 1px solid #fff;
+}
+
+
+/************************************
+MICS
+************************************/
+
+.loader {
+    display: block;
+    margin: 20px auto 0;
+    vertical-align: middle;
+}
+
+#preloader {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: #fff;
+    z-index: 11000;
+    position: fixed;
+    display: block
+}
+
+.preloader {
+    position: absolute;
+    margin: 0 auto;
+    left: 1%;
+    right: 1%;
+    top: 47%;
+    width: 65px;
+    height: 65px;
+    background: center center no-repeat none;
+    background-size: 65px 65px;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%
+}
+
+
+/******************************************
+COLOR BLUE
+******************************************/
+
+.yamm .dropdown .dropdown-menu {
+    border-top-color: #01bacf;
+}
+
+.iconitem a.shopicon i {
+    color: #01bacf !important;
+}
+
+.shop-desc small,
+.shop-meta a,
+.authorbox small,
+blockquote:before,
+blockquote:after,
+.blog-meta small a,
+.small-box i,
+.copyrights ul li:hover a,
+.footer .readmore,
+.breadcrumb>li a,
+.yamm h4,
+.yamm-content li:hover a,
+.yamm .hassubmenu li:hover a,
+.check li:before,
+.stat-count h3,
+.blog-desc h4:hover a,
+.post-meta li:after,
+.course-box small,
+.course-details h4:hover a,
+.course-footer i,
+a:hover,
+a:focus,
+.box i,
+.topbar .text-left i {
+    color: #01bacf;
+}
+
+.shop-extra .nav-tabs>li:hover a,
+.shop-extra .nav-tabs>li.active a,
+.modal .form-control,
+.form-control:focus,
+.btn-transparent {
+    border-color: #01bacf !important;
+}
+
+.cb,
+.box .event-desc small,
+.pagination a,
+.pagination>.active>a,
+.pagination>.active>a:focus,
+.pagination>.active>a:hover,
+.pagination>.active>span,
+.pagination>.active>span:focus,
+.pagination>.active>span:hover,
+.tags-widget a,
+.owl-theme-01 .owl-nav [class*="owl-"]:hover,
+.yamm .dropdown-menu li:hover .menu-button,
+.yamm .dropdown-menu li .menu-button,
+mark,
+.bgcolor1,
+.image-wrap:before,
+.image-wrap:after,
+.btn-primary {
+    border-color: #01bacf;
+    background-color: #01bacf;
+    box-shadow: inset 0 0 0 0 #00a8bd;
+    -webkit-transition: all ease 0.5s;
+    -moz-transition: all ease 0.5s;
+    transition: all ease 0.5s;
+}
+
+.pagination a:hover,
+.tags-widget a:hover,
+.btn-primary:hover {
+    color: #ffffff !important;
+    box-shadow: inset 0 100px 0 0 #00a8bd;
+    border-color: #00a8bd;
+}
+
+
+/******************************************
+COLOR GREEN
+******************************************/
+
+.menu-widget small,
+.course-footer .pull-right a {
+    color: #a94442 /*#82b440*/;
+}
+
+.btn-default {
+    border-color: #F44336;
+    background-color: #F44336;
+    box-shadow: inset 0 0 0 0 #74a632;
+    -webkit-transition: all ease 0.5s;
+    -moz-transition: all ease 0.5s;
+    transition: all ease 0.5s;
+}
+
+.btn-default:hover {
+    box-shadow: inset 0 100px 0 0 #74a632;
+    border-color: #74a632;
+}
+
+
+
+
+
+

@@ -1,0 +1,4 @@
+[0624/164905.684:ERROR:http_transport_win.cc(276)] WinHttpSendRequest: A operação foi concluída com êxito. (0x0)
+[0625/112102.969:ERROR:settings.cc(320)] Settings magic is not 1129342067
+[0625/113834.630:ERROR:http_transport_win.cc(276)] WinHttpSendRequest: A operação foi concluída com êxito. (0x0)
+[0626/122750.206:ERROR:settings.cc(320)] Settings magic is not 1129342067

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<title>Promoção</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale = 1">
+	<link rel="shortcut icon" href="img/logo/short.png" type="image/x-png">
+	<link rel="stylesheet" type="text/css" href="css/texto.css">
+    <script src="js/jquery.min.js"></script>
+
+</head>
+<body>
+
+<main>
+	
+	<section class="grid">
+		<div class="comprar">
+		
+			<div class="mercado">
+				<li class="mercado-conteudo">
+					<img src="img/realmadrid.jpg" alt="novidades">
+					<div class="mercado-botao">
+						
+						<button>Comprar</button>
+					</div>
+				</li>
+			</div>
+		</div>
+	</section>
+		
+	<script>
+		$("button").on("click", function(){
+			$(this).closest("li")
+			.find("img")
+			.clone()
+			.addClass("zoom")
+			.appendTo("body");
+		setTimeout(function(){
+			$(".zoom").remove();
+		}, 1000);
+		});
+	</script>
+	
+	
+</main>
+
+</body>
+</html>

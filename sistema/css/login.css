@@ -1,0 +1,707 @@
+
+*{
+	margin: 0;
+	padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+	width: 100%;
+  background-image: url('../img/salamaka1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0,0,0,0.6);
+  background-blend-mode: color;
+}
+
+/*************************************************
+********************LOGIN*************************
+*************************************************/
+
+.modal.login {
+    top: 50px;
+    width: 45%;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+.login .modal-backdrop.in {
+    opacity: 1;
+    background: url(images/pattern.png) repeat center center rgba(0, 0, 0, 1);
+}
+
+
+.login .modal-body  {
+	position: relative;
+	padding: 50px 0 50px 0;
+}
+
+.login .modal-content {
+    -webkit-box-shadow: 0 5px 15px rgba(0,0,0,.5);
+    box-shadow: 0 5px 15px rgba(0,0,0,.5);
+}
+
+.login .modal-content {
+    position: initial;
+    right: 0;
+    background-color: #fff;
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+    border: none;
+    border-radius: none;
+    outline: 0;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 3px 9px rgba(0,0,0,.5);
+	height: 100%;
+}
+
+.login .modal-dialog {
+    width: 100%;
+    margin: 0;
+    position: absolute;
+	right: 0;
+}
+
+
+.login .modal-header {
+    padding: 0;
+    padding-top: 20px;
+}
+
+.login .modal-header .close {
+	color: #444;
+	font-size: 30px;
+    transform: none;
+    font-weight: normal;
+}
+
+.login .modal-header, .close:focus, .close:hover {
+    color: #0db6ef;
+    opacity: 1;
+    text-shadow: none;
+}
+
+.login .modal-footer {
+    padding: 8px 15px;
+    text-align: right;
+    border-top: 1px solid #e5e5e5;
+}
+
+/****************************************
+*****************************************
+ACRESCIMO
+*****************************************
+****************************************/
+
+
+.modal {
+    top: 40%;
+    margin: -20px auto;
+}
+
+.modal-backdrop.in {
+    opacity: 1;
+    background: url(images/pattern.png) repeat center center rgba(0, 0, 0, 0.6);
+}
+
+.modal-header {
+    border-bottom: 0;
+    padding: 15px;
+    background: none;
+}
+
+.modal-content {
+    background-clip: padding-box;
+    background-color: transparent;
+    border: 0;
+    border-radius: 6px;
+    box-shadow: none !important;
+    outline: 0 none;
+    position: relative;
+}
+
+.modal .close {
+    font-size: 13px;
+    height: 40px;
+    padding: 0;
+    position: absolute;
+    right: 14px;
+    top: 27px;
+    width: 40px;
+    z-index: 111;
+    transform: rotate(315deg);
+}
+
+.close,
+.close:focus,
+.close:hover {
+    color: #ffffff;
+    opacity: 1;
+    text-shadow: none;
+}
+
+.modal .form-control {
+    background-color: transparent;
+    background-image: none;
+    border: 0;
+    border-radius: 0;
+    font-family: 'Droid Serif', sans-serif;
+    box-shadow: none;
+    color: #555;
+    display: block;
+    font-size: 16px;
+    line-height: 1.42857;
+    font-style: italic;
+    padding: 6px 12px;
+    width: 100%;
+    border-bottom: 4px solid #222;
+    height: 70px;
+    padding-left: 0;
+}
+
+.iconitem a {
+    padding-left: 8px !important;
+}
+
+/*-------------------------------------------------*/
+/*------------------LOGIN---------------------*/
+/*-----------------------------------------------*/
+
+.login {
+	width: 100%;
+	margin: 0 auto;
+	background: #fff;
+	top: 50px;
+    width: 50%;
+    margin: 2% auto;
+    padding: 8% 20px;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+    border-radius: 6px;
+}
+
+.login .conteudo{
+	width: 80%;
+	margin: 0 auto;
+	display: grid;
+    grid-gap: 6px;
+    padding-bottom: 28px;
+}
+.login .conteudo h1{
+	font-family: arimo, calibri, sans-serif;
+    font-size: 22px;
+	color: #666;
+}
+.login .conteudo p{
+	font-family: arimo, calibri, sans-serif;
+    font-size: 16px;
+	color: #666;
+}
+.login .conteudo span{
+	color: #2196F3;
+}
+
+.login .conta  {
+	width: 70%;
+	margin: 0 auto;
+}
+.login .nome  {
+	width: 100%;
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+}
+
+.login #nome{
+	display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.login input[type=text], input[type=password] {
+    width: 98%;
+    padding: 5px;
+    display: inline-block;
+	border: none;
+    border-bottom: 1px solid #ccc;
+	cursor: pointer;
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #555;
+	margin-bottom: 15px;
+}
+.login .submit {
+    width: 100%;
+    padding: 4px 0;
+    display: inline-block;
+	border: none;
+    border: 1px solid #2196F3;
+	border-radius: 2px;
+	background-color:  #2196F3;
+	cursor: pointer;
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #f1f1f1;
+	margin-bottom: 20px;
+}
+.login .submit:hover{
+    border-bottom: 1px solid #098ef9;
+	background-color:  #098ef9;
+}
+
+.login .img {
+    text-align: center;
+	width: 100%;
+    margin: 80px 0 40px 0;
+}
+.login .img img {
+    width: 160px;
+	height: 160px;
+}
+
+.login .conta  span{
+	font-family: calibri;
+	font-size: 15px;
+	color: #666;
+	align-items: center;
+}
+.login .conta  span img{
+	width: 20px;
+	height: 20px;
+}
+
+.login .indicacoes {
+	display: grid;
+    grid-gap: 6px;
+}
+.login .indicacoes p{
+	font-family: calibri, ariel;
+	font-size: 15px;
+	color: #666;
+}
+.login .indicacoes a{cursor: pointer; color: #2196F3; background: none; font-size: 14px;}
+
+
+/*-----------------------------------------------------------------------*/
+/*------------------------------CADASTRAR-------------------------------*/
+/*---------------------------------------------------------------------*/
+
+.modal.cadastro  {
+    top: 27px;
+    width: 50%;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+.cadastro  .modal-backdrop.in {
+    opacity: 1;
+    background: url(images/pattern.png) repeat center center rgba(0, 0, 0, 1);
+}
+
+
+.cadastro  .modal-body  {
+	position: relative;
+	padding: 60px 0 60px 0;
+}
+
+.cadastro  .modal-content {
+    -webkit-box-shadow: 0 5px 15px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+}
+
+.cadastro  .modal-content {
+    position: initial;
+    right: 0;
+    background-color: #fff;
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+    border: none;
+    border-radius: none;
+    outline: 0;
+    padding: 2% 0;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+	height: 100%;
+}
+
+.cadastro  .modal-dialog {
+    width: 100%;
+    margin: 0;
+    position: absolute;
+	right: 0;
+}
+
+
+.cadastro  .modal-header {
+    padding: 0;
+    padding-top: 20px;
+}
+
+.cadastro  .modal-header .close {
+	color: #444;
+	font-size: 30px;
+    transform: none;
+    font-weight: normal;
+}
+
+.cadastro  .modal-header, .close:focus, .close:hover {
+    color: #0db6ef;
+    opacity: 1;
+    text-shadow: none;
+}
+
+.cadastro  .modal-footer {
+    padding: 8px 15px;
+    text-align: right;
+    border-top: 1px solid #e5e5e5;
+}
+
+ 
+#regForm {
+  background-color: #ffffff;
+  margin: 20px auto 0 auto;
+  font-family: Raleway;
+  padding: 40px 0 10px;
+  width: 70%;
+  min-width: 300px;
+}
+
+#regForm  h1 {
+  text-align: center;
+  font-family: calibri, sans-serif;
+  font-size: 32px;
+  color: #333
+}
+
+#regForm  input {
+  padding: 6px 10px;
+  width: 100%;
+  font-size: 16px;
+  font-family: calibri, sans-serif;
+  border: 1px solid #ccc;
+  color: #555555;
+  border-radius: 2px;
+  margin: 5px 0;
+}
+
+/* Mark input boxes that gets an error on validation: */
+#regForm  input.invalid {
+  background-color: #ffdddd;
+}
+
+/* Hide all steps by default: */
+.tab {
+  display: none;
+}
+.tab span{
+  font-family: calibri, sans-serif;
+  font-size: 19px;
+  color: #555;
+}
+
+#regForm  button {
+  background-color: #2196F3;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  padding: 4px 16px;
+  font-size: 16px;
+  font-family: calibri, sans-serif;
+  cursor: pointer;
+}
+
+#regForm  button:hover {
+  opacity: 0.8;
+}
+
+#prevBtn {
+  background-color: #bbbbbb;
+}
+
+/* Make circles that indicate the steps of the form: */
+.step {
+  height: 12px;
+  width: 12px;
+  margin: 0 2px;
+  background-color: #607D8B;
+  border: none;  
+  border-radius: 50%;
+  display: inline-block;
+  opacity: 0.5;
+}
+
+.step.active {
+  opacity: 1;
+}
+
+/* Mark the steps that are finished and valid: */
+.step.finish {
+  background-color: #4CAF50;
+}
+
+
+
+/******************************************
+*******************************************
+*******************************************
+*******************************************
+*******************************************
+ACRESCIMMO
+*******************************************
+*******************************************
+*******************************************
+*******************************************
+*******************************************
+******************************************/
+
+
+
+/******************************************
+BUTTONS
+******************************************/
+
+.btn {
+    border-radius: 0;
+    font-size: 13px;
+    border: 1px solid #fff;
+    font-weight: bold;
+    color: #ffffff !important;
+    padding: 10px 30px;
+    text-transform: capitalize;
+}
+
+.btn-transparent {
+    color: #ffffff;
+    border: 1px solid #fff;
+}
+
+
+/************************************
+MICS
+************************************/
+
+.loader {
+    display: block;
+    margin: 20px auto 0;
+    vertical-align: middle;
+}
+
+#preloader {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: #fff;
+    z-index: 11000;
+    position: fixed;
+    display: block
+}
+
+.preloader {
+    position: absolute;
+    margin: 0 auto;
+    left: 1%;
+    right: 1%;
+    top: 47%;
+    width: 65px;
+    height: 65px;
+    background: center center no-repeat none;
+    background-size: 65px 65px;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    border-radius: 50%
+}
+
+
+/******************************************
+COLOR BLUE
+******************************************/
+
+.yamm .dropdown .dropdown-menu {
+    border-top-color: #01bacf;
+}
+
+.iconitem a.shopicon i {
+    color: #01bacf !important;
+}
+
+.shop-desc small,
+.shop-meta a,
+.authorbox small,
+blockquote:before,
+blockquote:after,
+.blog-meta small a,
+.small-box i,
+.copyrights ul li:hover a,
+.footer .readmore,
+.breadcrumb>li a,
+.yamm h4,
+.yamm-content li:hover a,
+.yamm .hassubmenu li:hover a,
+.check li:before,
+.stat-count h3,
+.blog-desc h4:hover a,
+.post-meta li:after,
+.course-box small,
+.course-details h4:hover a,
+.course-footer i,
+a:hover,
+a:focus,
+.box i,
+.topbar .text-left i {
+    color: #01bacf;
+}
+
+.shop-extra .nav-tabs>li:hover a,
+.shop-extra .nav-tabs>li.active a,
+.modal .form-control,
+.form-control:focus,
+.btn-transparent {
+    border-color: #01bacf !important;
+}
+
+.cb,
+.box .event-desc small,
+.pagination a,
+.pagination>.active>a,
+.pagination>.active>a:focus,
+.pagination>.active>a:hover,
+.pagination>.active>span,
+.pagination>.active>span:focus,
+.pagination>.active>span:hover,
+.tags-widget a,
+.owl-theme-01 .owl-nav [class*="owl-"]:hover,
+.yamm .dropdown-menu li:hover .menu-button,
+.yamm .dropdown-menu li .menu-button,
+mark,
+.bgcolor1,
+.image-wrap:before,
+.image-wrap:after,
+.btn-primary {
+    border-color: #01bacf;
+    background-color: #01bacf;
+    box-shadow: inset 0 0 0 0 #00a8bd;
+    -webkit-transition: all ease 0.5s;
+    -moz-transition: all ease 0.5s;
+    transition: all ease 0.5s;
+}
+
+.pagination a:hover,
+.tags-widget a:hover,
+.btn-primary:hover {
+    color: #ffffff !important;
+    box-shadow: inset 0 100px 0 0 #00a8bd;
+    border-color: #00a8bd;
+}
+
+
+/******************************************
+COLOR GREEN
+******************************************/
+
+.menu-widget small,
+.course-footer .pull-right a {
+    color: #a94442 /*#82b440*/;
+}
+
+.btn-default {
+    border-color: #F44336;
+    background-color: #F44336;
+    box-shadow: inset 0 0 0 0 #74a632;
+    -webkit-transition: all ease 0.5s;
+    -moz-transition: all ease 0.5s;
+    transition: all ease 0.5s;
+}
+
+.btn-default:hover {
+    box-shadow: inset 0 100px 0 0 #74a632;
+    border-color: #74a632;
+}
+
+
+@media screen and (max-width: 1000px){
+	.login {
+    width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    top: 50px;
+    width: 70%;
+    margin: 2% auto;
+    padding: 8% 20px;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+    border-radius: 6px;
+}
+
+.modal.cadastro {
+    top: 21px;
+    width: 70%;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+.cadastro .modal-content {
+    position: initial;
+    right: 0;
+    background-color: #fff;
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+    border: none;
+    border-radius: none;
+    outline: 0;
+    padding: 0;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+    height: 100%;
+}
+
+}
+
+@media screen and (max-width: 700px){
+	.login {
+    width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    top: 50px;
+    width: 98%;
+    margin: 2% auto;
+    padding: 8% 20px;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+    border-radius: 6px;
+}
+
+}
+.modal.cadastro {
+    top: 13px;
+    width: 98%;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+.cadastro .modal-content {
+    position: initial;
+    right: 0;
+    background-color: #fff;
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+    border: none;
+    border-radius: none;
+    outline: 0;
+    padding: 0;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,.5);
+    box-shadow: 0 1px 7px rgba(0,0,0,.5);
+    height: 100%;
+}
+
+}
+
+
+
